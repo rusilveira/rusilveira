@@ -40,18 +40,24 @@ The sensor node was developed in stages: [base firmware](https://github.com/rusi
 
 ---
 
-## EDUTECS research group website
+## Websites for research groups at Uniplac
 
-Institutional website for the EDUTECS research group (Education, Technologies and Systems) at Uniplac, Lages, SC, Brazil, with a project funded by FAPESC.
-I designed and developed it: a static site built with Astro and TypeScript, content edited by a non-technical coordinator through a visual CMS, strict security headers (Content Security Policy), accessibility checks and automated deployment on Cloudflare.
+I designed, built and maintain the institutional websites of two research groups at Uniplac (Lages, SC, Brazil). Both are edited by professors with no technical background, so the work is as much about making content safe to edit as about the code.
 
-[Visit the website](https://site-grupo-pesquisa.ruanpfs.workers.dev) · source code kept private by the research group
+| Website | About | Highlights |
+|---|---|---|
+| [EDUTECS](https://site-grupo-pesquisa.ruanpfs.workers.dev) | Education, Technologies and Systems research group, with a project funded by FAPESC | 460+ publications imported from the researchers' Lattes CVs with a Python script; every edit validated before publishing, with an automatic alert if it fails; repository and accounts handed over to the group's own GitHub organization |
+| [GPESIS](https://gpesis.ruanpfs.workers.dev) | Research group on Entrepreneurship, Sustainability, Innovation and Health | Built on the same foundation, adapted to the group's identity and content |
+
+Shared foundation: static sites with Astro and TypeScript, validated content schemas, a visual CMS (Pages CMS) for the professors, strict security headers (Content Security Policy, no inline code), accessibility checks, self-hosted fonts and cookie-free analytics, automated deployment on Cloudflare.
+
+Source code kept private by the research groups.
 
 ---
 
 ## Instrumentation in Practice
 
-[instrumentation-in-practice](https://github.com/rusilveira/instrumentation-in-practice): a progressive series of Python projects on industrial instrumentation and process control (4 to 20 mA signals, level measurement, PID, control valves), each one backed by verifiable references and validated results.
+[instrumentation-in-practice](https://github.com/rusilveira/instrumentation-in-practice): a roadmap of small, progressive Python projects on industrial instrumentation and process control (4 to 20 mA signals, level measurement, PID, control valves), each one to be backed by verifiable references and validated results. Work in progress: phase 1 (signals and calibration) is next.
 
 ---
 
@@ -61,7 +67,7 @@ I designed and developed it: a static site built with Astro and TypeScript, cont
 |---|---|
 | Embedded | C/C++, ESP32, PlatformIO, Arduino framework, LoRa (SX1276, RadioLib), HX711, DHT22, deep sleep |
 | Backend | Node.js, Express, PostgreSQL, REST APIs |
-| Web | React, Vite, Astro, TypeScript, HTML, CSS |
+| Web | React, Vite, Astro, TypeScript, HTML, CSS, Pages CMS, Cloudflare |
 | Field | Industrial instrumentation, transmitters, control valves, analyzers, control loops, calibration |
 
 ---
