@@ -6,12 +6,20 @@ Industrial maintenance technician specializing in instrumentation (transmitters,
 I build systems that carry a measurement from the field to the screen: sensors, embedded firmware, radio links, APIs and dashboards, designed to keep working in real operating conditions.
 
 <details>
-<summary>🇧🇷 Em português</summary>
+<summary>🇧🇷 Versão em português</summary>
 
 <br>
 
 Técnico de manutenção especializado em instrumentação industrial (transmissores, válvulas de controle, analisadores e malhas de controle) e estudante de Engenharia Elétrica no último ano.
 Desenvolvo sistemas que levam uma medição do campo até a tela: sensores, firmware embarcado, comunicação por rádio, APIs e painéis, projetados para continuar funcionando em condições reais de operação.
+
+**Sistema de monitoramento inteligente de colmeias.** Sistema IoT completo que monitora peso, clima interno e externo e bateria de colmeias, de um nó sensor movido a energia solar no campo até um painel web: nó sensor ESP32 com deep sleep ([esp32-beehive-sensor-node-lora](https://github.com/rusilveira/esp32-beehive-sensor-node-lora)), protocolo LoRa próprio com ACK, CRC16 e retransmissão ([esp32-lora-reliable-link](https://github.com/rusilveira/esp32-lora-reliable-link)), gateway LoRa para Wi-Fi ([esp32-beehive-lora-gateway](https://github.com/rusilveira/esp32-beehive-lora-gateway)), API em Node.js e PostgreSQL ([mms-backend](https://github.com/rusilveira/mms-backend)) e painel em React ([mms-frontend](https://github.com/rusilveira/mms-frontend), [demonstração](https://hive-plus-dashboard.vercel.app)).
+
+**Sites de grupos de pesquisa da Uniplac.** Projetei, desenvolvi e mantenho os sites institucionais de dois grupos de pesquisa da Uniplac (Lages/SC), publicados no domínio da universidade: [EDUTECS](https://edutecs.uniplaclages.edu.br) (Educação, Tecnologias e Sistemas, com projeto financiado pela FAPESC) e [GPESIS](https://gpesis.uniplaclages.edu.br) (Empreendedorismo, Sustentabilidade, Inovação e Saúde). Os professores editam o conteúdo sozinhos, por um painel visual, e cada alteração é verificada antes de ir ao ar. No EDUTECS: mais de 460 publicações importadas dos currículos Lattes com um script em Python, Lighthouse de 99 a 100, cabeçalhos de segurança nota A+ e contas passadas para a organização do próprio grupo. Código mantido privado pelos grupos.
+
+**Instrumentation in Practice.** [instrumentation-in-practice](https://github.com/rusilveira/instrumentation-in-practice): roteiro de pequenos projetos progressivos em Python sobre instrumentação industrial e controle de processos (sinais de 4 a 20 mA, medição de nível, PID, válvulas de controle), cada um com referências verificáveis e resultados validados. Em andamento.
+
+**Contato:** [LinkedIn](https://www.linkedin.com/in/ruan-silveira-494110257)
 
 </details>
 
@@ -42,12 +50,12 @@ The sensor node was developed in stages: [base firmware](https://github.com/rusi
 
 ## Websites for research groups at Uniplac
 
-I designed, built and maintain the institutional websites of two research groups at Uniplac (Lages, SC, Brazil). Both are edited by professors with no technical background, so the work is as much about making content safe to edit as about the code.
+I designed, built and maintain the institutional websites of two research groups at Uniplac (Lages, SC, Brazil), both published on the university's own domain. Both are edited by professors with no technical background, so the work is as much about making content safe to edit as about the code.
 
 | Website | About | Highlights |
 |---|---|---|
-| [EDUTECS](https://site-grupo-pesquisa.ruanpfs.workers.dev) | Education, Technologies and Systems research group, with a project funded by FAPESC | 460+ publications imported from the researchers' Lattes CVs with a Python script; every edit validated before publishing, with an automatic alert if it fails; repository and accounts handed over to the group's own GitHub organization |
-| [GPESIS](https://gpesis.ruanpfs.workers.dev) | Research group on Entrepreneurship, Sustainability, Innovation and Health | Built on the same foundation, adapted to the group's identity and content |
+| [EDUTECS](https://edutecs.uniplaclages.edu.br) | Education, Technologies and Systems research group, with a project funded by FAPESC | 460+ publications imported from the researchers' Lattes CVs with a Python script; every edit validated before publishing, with an automatic alert if it fails; Lighthouse 99 to 100 and A+ security headers; repository and accounts handed over to the group's own GitHub organization |
+| [GPESIS](https://gpesis.uniplaclages.edu.br) | Research group on Entrepreneurship, Sustainability, Innovation and Health | Built on the same foundation, adapted to the group's identity and content |
 
 Shared foundation: static sites with Astro and TypeScript, validated content schemas, a visual CMS (Pages CMS) for the professors, strict security headers (Content Security Policy, no inline code), accessibility checks, self-hosted fonts and cookie-free analytics, automated deployment on Cloudflare.
 
